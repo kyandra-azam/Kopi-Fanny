@@ -6,11 +6,11 @@ const SITE = {
   name: "Dimsum Mentaiku",
   // Nomor WhatsApp: awali 62, tanpa +, tanpa 0 di depan. Contoh: 6281234567890
   waNumber: "6281234567890",
-  address: "[Isi alamat lengkap toko]",
-  hours: "[Isi jam buka, contoh: Setiap hari 10.00 - 21.00]",
+  address: "Toko dan salon Fanny, Toko fanny lantai 2. Jln.sirsak no.4a,depan rs.zahirah. RT 10/01, JAGAKARSA Terletak di, Lt 2, RT.9/RW.1, Jagakarsa, Kec. Jagakarsa, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12620",
+  hours: "08.00 - 23.00 WIB",
   city: "",        // nama kota, contoh: "Bandung". Dipakai untuk SEO lokal
-  instagram: "",   // contoh: "dimsummentaiku" (tanpa @). Kosongkan jika belum ada
-  mapsUrl: "",     // tempel link Google Maps toko. Kosongkan jika belum ada
+  instagram: "@dimsummentaiku",   // contoh: "dimsummentaiku" (tanpa @). Kosongkan jika belum ada
+  mapsUrl: "https://maps.app.goo.gl/dydZbwMcnU8Ft9Uz6",     // tempel link Google Maps toko. Kosongkan jika belum ada
   siteUrl: "",     // alamat website setelah online, contoh: "https://dimsummentaiku.com"
 
   // Link toko di aplikasi pesan-antar. Isi yang ada saja, sisanya biarkan kosong
