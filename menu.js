@@ -3,9 +3,9 @@
    ============================================================ */
 
 const SITE = {
-  name: "Dimsum Mentaiku",
+  name: "Kopi Fanny",   // nama toko
   // Nomor WhatsApp: awali 62, tanpa +, tanpa 0 di depan. Contoh: 6281234567890
-  waNumber: "6281234567890",
+  waNumber: "6289520482005",
   address: "Toko dan salon Fanny, Toko fanny lantai 2. Jln.sirsak no.4a,depan rs.zahirah. RT 10/01, JAGAKARSA Terletak di, Lt 2, RT.9/RW.1, Jagakarsa, Kec. Jagakarsa, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12620",
   hours: "08.00 - 23.00 WIB",
   city: "",        // nama kota, contoh: "Bandung". Dipakai untuk SEO lokal
